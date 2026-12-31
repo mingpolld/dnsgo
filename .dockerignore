@@ -1,0 +1,10 @@
+# Exclude prebuilt binary, dependencies, and runtime logs from Docker build context
+dns
+.git
+.gitignore
+frontend/node_modules
+frontend/dist
+backend/webui/dist
+backend/logs
+backend/godns-server
+databases
